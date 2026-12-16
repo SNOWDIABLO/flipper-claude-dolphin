@@ -1,11 +1,11 @@
 App(
     appid="claude_story",
-    name="Claude & le Dauphin",
+    name="Claude & the Dolphin",
     apptype=FlipperAppType.EXTERNAL,
     entry_point="claude_story_app",
     stack_size=4 * 1024,
     fap_category="Games",
-    fap_description="Histoire a choix: Claude tombe dans le Flipper",
+    fap_description="A story + quiz game: Claude falls inside a Flipper and must find the exit.",
     fap_author="SnowDiablo",
     fap_version="1.0",
     fap_icon="app_icon.png",
