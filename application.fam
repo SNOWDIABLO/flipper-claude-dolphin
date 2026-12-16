@@ -8,5 +8,6 @@ App(
     fap_description="Histoire a choix: Claude tombe dans le Flipper",
     fap_author="SnowDiablo",
     fap_version="1.0",
+    fap_icon="app_icon.png",
     fap_icon_assets="images",
 )
